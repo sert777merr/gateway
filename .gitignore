@@ -1,0 +1,4 @@
+vendor/ 
+*.log 
+request.log 
+error.log 
